@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodimala Lakshmi Prasanna | Data Analyst Portfolio</title>
+    
+    <style>
+        /* ==================================== */
+        /* 1. Global Reset & Typography         */
+        /* ==================================== */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #eef2f7; /* Light background */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: #0056b3; /* Primary color: Blue */
+        }
+
+        /* ==================================== */
+        /* 2. Layout & Structure                */
+        /* ==================================== */
+        section {
+            padding: 40px 20px;
+            margin: 30px auto;
+            max-width: 960px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        /* ==================================== */
+        /* 3. Header and Navigation             */
+        /* ==================================== */
+        header {
+            background-color: #0056b3; 
+            color: white;
+            padding: 1.5em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        nav a {
+            color: #eef2f7;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffcc00; /* Accent color: Gold */
+        }
+
+        /* ==================================== */
+        /* 4. Skills List & Certifications      */
+        /* ==================================== */
+        #skills ul, #certifications ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        #skills li, #certifications li {
+            background-color: #f4f4f4;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            font-size: 0.95em;
+        }
+        
+        #certifications li a {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        #certifications li a:hover {
+            text-decoration: underline;
+        }
+
+        /* ==================================== */
+        /* 5. Projects Styling                  */
+        /* ==================================== */
+        .project-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: #007bff; /* Secondary blue */
+        }
+
+        .project-card a {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .project-card a:hover {
+            background-color: #0056b3;
+        }
+
+        /* ==================================== */
+        /* 6. Footer                            */
+        /* ==================================== */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home">
+        <h1>Kodimala Lakshmi Prasanna</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a Data Analyst specializing in transforming raw data into business insights using SQL, Python, Excel, and Power BI. I am passionate about data-driven storytelling and improving organizational efficiency.</p>
+        <p>Currently seeking challenging opportunities to apply my analytical and technical skills at a growth-focused consulting company.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Key Projects</h2>
+
+        <article class="project-card">
+            <h3>Renusharama Foundation Intern Application Analysis</h3>
+            <p>Designed a Power BI dashboard to analyze over 500 intern applications. I used Python (Pandas) for efficient data cleaning and utilized **geospatial visualization** for tracking applicant distribution, providing actionable insights for recruitment strategy.</p>
+            <a href="https://github.com/lakshmiprasannakodimala78-blip/Application-insight-Dashboard" target="_blank">View Project Report &rarr;</a>
+        </article>
+        
+        <article class="project-card">
+            <h3>Clinical-Trial-Patient-Recruitment-and-Adherence-Monitoring</h3>
+            <p>Developed an interactive sales dashboard in **Power BI** for a retail client. Used **SQL** to query and aggregate monthly sales data from a centralized database, resulting in a **15% faster reporting cycle**.</p>
+            <a href="https://github.com/lakshmiprasannakodimala78-blip/Clinical-Trial-Patient-Recruitment-and-Adherence-Monitoring" target="_blank">View Dashboard &rarr;</a>
+        </article>
+
+        <article class="project-card">
+            <h3>cosmetic-recommendation-system</h3>
+            <p>Built a predictive model using **Python** (Scikit-learn) and visualized key churn drivers in **Tableau**. Identified factors leading to customer attrition, helping the marketing team reduce churn risk by **8%**.</p>
+            <a href="https://github.com/lakshmiprasannakodimala78-blip/cosmetic-recommendation-system" target="_blank">View Code & Analysis &rarr;</a>
+        </article>
+
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>Programming/Scripting:Python (Pandas, NumPy, Matplotlib, Scikit-learn), SQL (PostgreSQL, MySQL)</li>
+            <li>Data Visualization:Power BI (Expert), Tableau, Microsoft Excel (Advanced)</li>
+            <li>Databases & Cloud:Data Warehousing Concepts, Basic AWS/Azure Knowledge, ETL Principles</li>
+            <li>Statistical Analysis:Regression Analysis, A/B Testing, Hypothesis Testing</li>
+        </ul>
+    </section>
+    
+    <section id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li><a href="[LINK TO CERTIFICATE 1]" target="_blank">Google Data Analytics Professional Certificate</a> (Coursera)</li>
+            <li><a href="[LINK TO CERTIFICATE 2]" target="_blank">Microsoft Certified: Data Analyst Associate (Power BI)</a></li>
+            <li><a href="[LINK TO CERTIFICATE 3]" target="_blank">Advanced SQL for Data Science</a> (Platform Name)</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Get in Touch</h2>
+        <p>I am available for new opportunities and eager to discuss how my data analysis skills can benefit your organization.</p>
+        
+        <p>📧 Email: <a href="mailto:lakshmiprasannakodimala78@gmail.com">lakshmiprasannakodimala78@gmail.com</a></p>
+        <p>📞 Contact: <a href="tel:+918555905529">+91-8555905529</a></p>
+        <p>🔗 LinkedIn: https://www.linkedin.com/in/connectlakshmiprasannakodimala/</p>
+        <p>💻 GitHub: https://github.com/lakshmiprasannakodimala78-blip</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Kodimalal Lakshmi Prasanna | Data Analyst Portfolio</p>
+    </footer>
+</body>
+</html>
